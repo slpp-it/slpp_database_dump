@@ -84,7 +84,7 @@ CREATE TABLE `hero_slider` (
 
 LOCK TABLES `hero_slider` WRITE;
 /*!40000 ALTER TABLE `hero_slider` DISABLE KEYS */;
-INSERT INTO `hero_slider` VALUES (1,'','#FFE9C2','Nation Built on Strength','#e6ae37','Guided by experience and vision, we continue building a stable and stronger Sri Lanka for all.','#e4f5f5','image','images/hero_slider/cover.jpg',NULL,NULL,2,1),(2,'','#FFF7EA','Shaping Tomorrow','#e4f5f5','We are driving meaningful progress today to secure a stronger and more resilient Sri Lanka for the future.','#e4f5f5','video','images/hero_slider/cover2.mp4','00:27','00:32',1,1);
+INSERT INTO `hero_slider` VALUES (1,'','#FFE9C2','Nation Built on Strength','#e6ae37','Guided by experience and vision, we continue building a stable and stronger Sri Lanka for all.','#e4f5f5','image','images/hero_slider/cover.png',NULL,NULL,2,1),(2,'','#FFF7EA','Shaping Tomorrow','#e4f5f5','We are driving meaningful progress today to secure a stronger and more resilient Sri Lanka for the future.','#e4f5f5','video','images/hero_slider/cover2.mp4','00:27','00:32',1,1);
 /*!40000 ALTER TABLE `hero_slider` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -170,4 +170,4 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-05-06  0:48:35
+-- Dump completed on 2026-05-08 14:27:48
